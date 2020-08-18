@@ -60,18 +60,18 @@ Projects branches are updated frequently using Github's issue/pull request syste
 
 
 ## Creating a Pull Request
-1. Goto: https://github.com/<YourUsername>/hadatac/pulls
+1. Goto: 
+    * `https://github.com/<YourUsername>/hadatac/pulls`
 2. Click "New Pull Request"
 3. Set base using the dropdown and select the development branch
     * Should be HHEAR or LESA
 4. Set compare using the dropdown and select the branch you're developing on
 5. Click “Create pull request” button
-6. Enter a title and detailed description 
-    * These will look very similar to the issue if the pull request is addressing only one issue
 
 ![Creating Pull Request](https://drive.google.com/a/g.rit.edu/uc?export=view&id=1uLQ4BdolU6HbOY0wZfH7SBc2R5cIL_T-)
 
-
+6. Enter a title and detailed description 
+    * These will look very similar to the issue if the pull request is addressing only one issue
 7. Assign a reviewer using the gear button
     * This should never be you
     * Be sure to let them know 
