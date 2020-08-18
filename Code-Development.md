@@ -28,11 +28,19 @@ Projects branches are updated frequently using Github's issue/pull request syste
 
 
 ## Creating a Fork
-
+1. Goto: 
+    * `https://github.com/paulopinheiro1234/hadatac`
+2. Click the "Fork" button in the top right
+3. Choose your GitHub account
+4. Go to your project folder location
+    * `cd project_folder_path`
+5. Clone your fork
+    * `git clone https://github.com/<YourUsername>/hadatac.git`
+6. Install HADatAc
 
 ## Code Development
-1. Goto your project folder through your command line
-    * `cd project_folder_path`
+1. Go to your project folder through your command line
+    * `cd hadatac`
 2. Add Hadatac Repository
     * `git remote add hadatac git://github.com/paulopinheiro1234/hadatac.git`
 3. Develop tests for the new feature or bug
@@ -43,7 +51,7 @@ Projects branches are updated frequently using Github's issue/pull request syste
     * `git status`
 6. Add changed files to a commit
     * `git add file1 file2`
-* Do not add files specific to your configuration
+    * Do not add files specific to your configuration
 7. Commit files
     * `git commit -m “Description of changes”`
 8. Backup changes to Github
