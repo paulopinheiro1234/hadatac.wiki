@@ -4,7 +4,7 @@ This page provides instructions and links on how to use HADatAc for the first ti
 
 ## Installing HADatAc
 
-When installing HADatAc for the first time, we strongly recommend installing a __development version__ that can run on either Linux (as described in [Section 1.2](https://github.com/paulopinheiro1234/hadatac/wiki/HADatAc-User-Guide#12-on-linux-development)) or MacOS (as described in [Section 1.3.](https://github.com/paulopinheiro1234/hadatac/wiki/HADatAc-User-Guide#13-on-macos-development)).
+When installing HADatAc for the first time, we strongly recommend installing a __development version__ that can run on either Linux (as described in [Section 1.2](https://github.com/paulopinheiro1234/hadatac/wiki/1.2.-Installing-for-Linux-(Developer))) or MacOS (as described in [Section 1.3.](https://github.com/paulopinheiro1234/hadatac/wiki/HADatAc-User-Guide#13-on-macos-development)).
 
 ## Setting Up HADatAc
 
